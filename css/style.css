@@ -231,11 +231,11 @@ img {
 
 @keyframes aparecer {
   0% {
-      opacity: 0;
+    opacity: 0;
   }
 
   100% {
-      opacity: 1;
+    opacity: 1;
   }
 }
 
@@ -738,13 +738,14 @@ a.en:before {
   border-radius: 12px;
   margin-top: 40px;
   background-position: center;
-  transition: 0.6s;
+  transition: 0.4s;
+  cursor: pointer;
 }
 
 .banner .boton_contactar:hover {
   background: #47a7f5 radial-gradient(circle, transparent 1%, #47a7f5 1%) center/15000%;
   border: 3px #2b9efd solid;
-  transition: 0.6s;
+  transition: 0.4s;
 }
 
 .banner .imagen {
@@ -1153,6 +1154,35 @@ a.en:before {
   .galleria .galleria-item img {
     height: 250px;
   }
+}
+
+.galleria .boton {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+
+.galleria .boton_ver_mas,
+.galleria .boton_ver_menos {
+  background-color: var(--color-dark);
+  border: 3px var(--color-dark) solid;
+  color: var(--color-white);
+  font-size: var(--14-size);
+  width: max-content;
+  padding: 10px 25px;
+  border-radius: 12px;
+  margin-top: 40px;
+  background-position: center;
+  transition: 0.4s;
+  cursor: pointer;
+}
+
+.galleria .boton_ver_mas:hover,
+.galleria .boton_ver_menos:hover {
+  background: #47a7f5 radial-gradient(circle, transparent 1%, #47a7f5 1%) center/15000%;
+  border: 3px #2b9efd solid;
+  transition: 0.4s;
 }
 
 /*--------------------------------------------------------------

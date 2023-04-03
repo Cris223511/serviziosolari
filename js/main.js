@@ -139,3 +139,65 @@ new Swiper(".testimonianze-slider", {
 const galelryLightbox = GLightbox({
   selector: ".galleria-lightbox",
 });
+
+const galleryContainer = document.querySelector('.gallery-container');
+const showMoreButton = document.querySelector('.boton_ver_mas');
+const showLessButton = document.querySelector('.boton_ver_menos');
+
+const IMAGES_PER_PAGE = 4;
+
+let currentPage = 1;
+
+const totalPages = Math.ceil(galleryContainer.children.length / IMAGES_PER_PAGE);
+
+function showPage(page) {
+  const startIndex = (page - 1) * IMAGES_PER_PAGE;
+  const endIndex = startIndex + IMAGES_PER_PAGE;
+  for (let i = startIndex; i < endIndex && i < galleryContainer.children.length; i++) {
+    galleryContainer.children[i].classList.remove('d-none');
+  }
+}
+
+function hidePage(page) {
+  const startIndex = (page - 1) * IMAGES_PER_PAGE;
+  const endIndex = startIndex + IMAGES_PER_PAGE;
+  for (let i = startIndex; i < endIndex && i < galleryContainer.children.length; i++) {
+    galleryContainer.children[i].classList.add('d-none');
+  }
+}
+
+function updateButtons() {
+  if (currentPage === 1) {
+    showMoreButton.classList.remove('d-none');
+    showLessButton.classList.add('d-none');
+  } else if (currentPage === totalPages) {
+    showMoreButton.classList.add('d-none');
+    showLessButton.classList.remove('d-none');
+  } else {
+    showMoreButton.classList.remove('d-none');
+    showLessButton.classList.remove('d-none');
+  }
+}
+
+showPage(currentPage);
+updateButtons();
+
+showMoreButton.addEventListener('click', () => {
+  currentPage++;
+  showPage(currentPage);
+  updateButtons();
+  if (currentPage === totalPages) {
+    showMoreButton.classList.add('d-none');
+  }
+});
+
+showLessButton.addEventListener('click', () => {
+  hidePage(currentPage);
+  currentPage--;
+  showPage(currentPage);
+  updateButtons();
+  if (currentPage === 1) {
+    showLessButton.classList.add('d-none');
+  }
+  showMoreButton.classList.remove('d-none');
+});
