@@ -196,6 +196,7 @@ img {
 
 .preloader .imagen {
   position: absolute;
+  opacity: 0;
 }
 
 .preloader .ring {
@@ -225,6 +226,16 @@ img {
 
   100% {
     opacity: 0;
+  }
+}
+
+@keyframes aparecer {
+  0% {
+      opacity: 0;
+  }
+
+  100% {
+      opacity: 1;
   }
 }
 
@@ -610,6 +621,27 @@ img {
   margin-right: 10px;
 }
 
+.language-selected-en {
+  display: flex;
+  align-items: center;
+  z-index: 10000;
+  font-weight: 400;
+  color: var(--color-primary);
+  cursor: pointer;
+}
+
+.language-selected-en:before {
+  content: "";
+  display: inline-block;
+  width: 30px;
+  height: 30px;
+  margin-bottom: -10px;
+  background-image: url(../img/flag-english.png);
+  background-size: contain;
+  background-repeat: no-repeat;
+  margin-right: 10px;
+}
+
 .language ul {
   position: absolute;
   width: 150px;
@@ -629,7 +661,7 @@ img {
 
 .language ul li a {
   display: block;
-  color: var(--color-primary);
+  color: black;
   font-weight: 300;
   padding: 5px 10px;
 }
@@ -656,6 +688,10 @@ a.it:before {
 
 a.es:before {
   background-image: url(../img/flag-spanish.jpg);
+}
+
+a.en:before {
+  background-image: url(../img/flag-english.png);
 }
 
 .language:hover ul {

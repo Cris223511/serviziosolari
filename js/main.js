@@ -2,21 +2,21 @@
 # Preloader
 --------------------------------------------------------------*/
 
+let imagen = document.querySelector('.preloader .imagen');
 let preloader = document.querySelector(".preloader");
 
 document.body.style.overflow = "hidden";
 
-if (preloader) {
-  window.addEventListener("load", () => {
-    setTimeout(() => {
-      preloader.classList.add("desaparecer");
-      preloader.addEventListener("animationend", () => {
-        preloader.style.display = "none";
-        document.body.style.overflow = "auto";
-      });
-    }, 1500);
-  });
-}
+imagen.classList.add('aparecer');
+window.addEventListener("load", () => {
+  setTimeout(() => {
+    preloader.classList.add("desaparecer");
+    preloader.addEventListener("animationend", () => {
+      preloader.style.display = "none";
+      document.body.style.overflow = "auto";
+    });
+  }, 2000);
+});
 
 /*--------------------------------------------------------------
 # Ir arriba
