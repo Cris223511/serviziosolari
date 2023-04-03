@@ -1,0 +1,136 @@
+/*--------------------------------------------------------------
+# Preloader
+--------------------------------------------------------------*/
+
+let preloader = document.querySelector('.preloader');
+
+document.body.style.overflow = 'hidden';
+
+if (preloader) {
+    window.addEventListener('load', () => {
+        setTimeout(() => {
+            preloader.classList.add('desaparecer');
+            preloader.addEventListener('animationend', () => {
+                preloader.style.display = 'none';
+                document.body.style.overflow = 'auto';
+            });
+        }, 1500);
+    });
+}
+
+/*--------------------------------------------------------------
+# Ir arriba
+--------------------------------------------------------------*/
+
+let backtotop = document.querySelector('.back-to-top');
+
+if (backtotop) {
+    const toggleBacktotop = () => {
+        if (window.scrollY > 100) {
+            backtotop.classList.add('active2');
+        } else {
+            backtotop.classList.remove('active2');
+        }
+    };
+    window.addEventListener('load', toggleBacktotop);
+    window.addEventListener('scroll', toggleBacktotop);
+}
+
+/*--------------------------------------------------------------
+# Navegador lateral
+--------------------------------------------------------------*/
+
+var toggle = document.querySelector(".toggle");
+var menu = document.getElementById("menu");
+var sidebar = document.querySelector('.navegador_lateral');
+
+toggle.addEventListener("click", function () {
+    sidebar.classList.toggle('active3');
+    if (sidebar.classList.contains('active3')) {
+        document.body.style.overflow = 'hidden';
+    } else {
+        setTimeout(function () {
+            document.body.style.overflow = 'auto';
+        }, 300);
+    }
+});
+
+menu.addEventListener("click", function () {
+    toggle.click();
+});
+
+/*--------------------------------------------------------------
+# Cookies
+--------------------------------------------------------------*/
+
+const cookies = document.querySelector('.cookies');
+const cancelarCookies = document.querySelector('.btn1');
+const aceptarCookies = document.querySelector('.btn2');
+
+window.addEventListener('load', function () {
+    if (localStorage.getItem("cookiesAccepted") == null || localStorage.getItem("cookiesAccepted") == "false") {
+        localStorage.setItem('cookiesAccepted', false);
+        setTimeout(function () {
+            cookies.classList.add('active');
+        }, 4000);
+    } else {
+        cookies.style.display = "none";
+    }
+});
+
+cancelarCookies.addEventListener('click', function () {
+    cookies.style.display = "none";
+});
+
+aceptarCookies.addEventListener('click', function () {
+    setCookie('miCookie', 'miValor', 7);
+    cookies.style.display = "none";
+    localStorage.setItem('cookiesAccepted', true);
+});
+
+function setCookie(name, value, expirationDays) {
+    const expirationMs = expirationDays * 24 * 60 * 60 * 1000;
+    const expirationDate = new Date(Date.now() + expirationMs).toUTCString();
+    const cookieValue = `${name}=${encodeURIComponent(value)}; expires=${expirationDate}; path=/`;
+
+    document.cookie = cookieValue;
+    localStorage.setItem(name, value);
+}
+
+/*--------------------------------------------------------------
+# Testimonials (Swiper Library)
+--------------------------------------------------------------*/
+
+new Swiper('.testimonianze-slider', {
+    speed: 600,
+    loop: true,
+    autoplay: {
+        delay: 5000,
+        disableOnInteraction: false
+    },
+    slidesPerView: 'auto',
+    pagination: {
+        el: '.swiper-pagination',
+        type: 'bullets',
+        clickable: true
+    },
+    breakpoints: {
+        320: {
+            slidesPerView: 1,
+            spaceBetween: 20
+        },
+
+        1200: {
+            slidesPerView: 2,
+            spaceBetween: 20
+        }
+    }
+});
+
+/*--------------------------------------------------------------
+# Galleria (GLightbox)
+--------------------------------------------------------------*/
+
+const galelryLightbox = GLightbox({
+    selector: '.galleria-lightbox'
+  });
