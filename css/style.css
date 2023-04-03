@@ -1168,13 +1168,14 @@ a.en:before {
   background-color: var(--color-dark);
   border: 3px var(--color-dark) solid;
   color: var(--color-white);
-  font-size: var(--14-size);
+  font-size: 12px;
   width: max-content;
   padding: 10px 25px;
   border-radius: 12px;
   margin-top: 40px;
   background-position: center;
   transition: 0.4s;
+  text-align: center;
   cursor: pointer;
 }
 
