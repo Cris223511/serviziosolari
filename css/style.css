@@ -729,7 +729,7 @@ a.fr:before {
 # lenguajes Lateral
 --------------------------------------------------------------*/
 
-.language2 {
+.language-lateral .language2 {
   position: fixed;
   top: 20px;
   left: 15px;
@@ -737,7 +737,7 @@ a.fr:before {
   display: none;
 }
 
-.ul {
+.language-lateral .ul {
   position: fixed;
   top: 45px;
   left: 15px;
@@ -750,14 +750,14 @@ a.fr:before {
   display: none;
 }
 
-.ul .li {
+.language-lateral .ul .li {
   display: flex;
   flex-direction: row;
   justify-content: space-between;
   list-style: none;
 }
 
-.ul .li a {
+.language-lateral .ul .li a {
   display: block;
   color: black;
   font-weight: 300;
@@ -768,7 +768,7 @@ a.fr:before {
   background-color: #f8f8f8;
 }
 
-.ul .li a:before {
+.language-lateral .ul .li a:before {
   content: "";
   display: inline-block;
   width: 25px;
@@ -781,7 +781,7 @@ a.fr:before {
 }
 
 @media (max-width: 479px) {
-  .language2 {
+  .language-lateral .language2 {
     display: block;
   }
 }
