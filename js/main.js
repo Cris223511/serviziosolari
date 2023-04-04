@@ -2,21 +2,23 @@
 # Lenguajes (lateral)
 --------------------------------------------------------------*/
 
-let language2 = document.querySelector(".language2");
-let ul = document.querySelector(".ul");
-let li = document.querySelectorAll(".li");
+window.addEventListener("load", () => {
+  let language2 = document.querySelector(".language2");
+  let ul = document.querySelector(".ul");
+  let li = document.querySelectorAll(".li");
 
-language2.addEventListener("click", function() {
-  if (getComputedStyle(ul).display === "none") {
-    ul.style.display = "block";
-  } else {
-    ul.style.display = "none";
-  }
-});
+  language2.addEventListener("click", function () {
+    if (getComputedStyle(ul).display === "none") {
+      ul.style.display = "block";
+    } else {
+      ul.style.display = "none";
+    }
+  });
 
-li.forEach(function(item) {
-  item.addEventListener("click", function() {
-    ul.style.display = "none";
+  li.forEach(function (item) {
+    item.addEventListener("click", function () {
+      ul.style.display = "none";
+    });
   });
 });
 
