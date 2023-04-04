@@ -417,10 +417,6 @@ img {
   .topbar {
     display: none;
   }
-
-  .toggle {
-    top: 10px !important;
-  }
 }
 
 /*--------------------------------------------------------------
@@ -567,6 +563,12 @@ img {
   }
 }
 
+@media (max-width: 479px) {
+  .toggle {
+    top: 10px !important;
+  }
+}
+
 /*--------------------------------------------------------------
 # Lenguajes
 --------------------------------------------------------------*/
@@ -642,6 +644,27 @@ img {
   margin-right: 10px;
 }
 
+.language-selected-fr {
+  display: flex;
+  align-items: center;
+  z-index: 10000;
+  font-weight: 400;
+  color: var(--color-primary);
+  cursor: pointer;
+}
+
+.language-selected-fr:before {
+  content: "";
+  display: inline-block;
+  width: 30px;
+  height: 30px;
+  margin-bottom: -10px;
+  background-image: url(../img/flag-french.png);
+  background-size: contain;
+  background-repeat: no-repeat;
+  margin-right: 10px;
+}
+
 .language ul {
   position: absolute;
   width: 150px;
@@ -694,8 +717,74 @@ a.en:before {
   background-image: url(../img/flag-english.png);
 }
 
+a.fr:before {
+  background-image: url(../img/flag-french.png);
+}
+
 .language:hover ul {
   display: block;
+}
+
+/*--------------------------------------------------------------
+# lenguajes Lateral
+--------------------------------------------------------------*/
+
+.language2 {
+  position: fixed;
+  top: 20px;
+  left: 15px;
+  z-index: 1099;
+  display: none;
+}
+
+.language2 ul {
+  position: absolute;
+  width: 150px;
+  background-color: var(--color-white);
+  border: 1px solid #f8f8f8;
+  padding: 0px !important;
+  box-shadow: 0px 1px 20px -10px rgba(0, 0, 0, 0.5);
+  display: none;
+}
+
+.language2 ul li {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  list-style: none;
+}
+
+.language2 ul li a {
+  display: block;
+  color: black;
+  font-weight: 300;
+  padding: 5px 10px;
+}
+
+.language2 ul li:hover {
+  background-color: #f8f8f8;
+}
+
+.language2 ul li a:before {
+  content: "";
+  display: inline-block;
+  width: 25px;
+  height: 25px;
+  margin-bottom: -10px;
+  background-size: contain;
+  background-repeat: no-repeat;
+  vertical-align: middle;
+  margin-right: 10px;
+}
+
+.language2:hover ul {
+  display: block;
+}
+
+@media (max-width: 479px) {
+  .language2 {
+    display: block;
+  }
 }
 
 /*--------------------------------------------------------------
