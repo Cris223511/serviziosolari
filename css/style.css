@@ -1267,9 +1267,15 @@ a.fr:before {
   cursor: pointer;
 }
 
+.galleria .boton_ver_mas:focus,
+.galleria .boton_ver_menos:focus {
+  outline: none !important;
+  box-shadow: none !important;
+}
+
 .galleria .boton_ver_mas:hover,
 .galleria .boton_ver_menos:hover {
-  background: #47a7f5 radial-gradient(circle, transparent 1%, #47a7f5 1%) center/15000%;
+  background-color: #47a7f5;
   border: 3px #2b9efd solid;
   transition: 0.4s;
 }

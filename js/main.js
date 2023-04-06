@@ -163,3 +163,65 @@ function setCookie(name, value, expirationDays) {
 const galelryLightbox = GLightbox({
   selector: ".galleria-lightbox",
 });
+
+const contenedorGaleria = document.querySelector('.gallery-container');
+const botonVerMas = document.querySelector('.boton_ver_mas');
+const botonVerMenos = document.querySelector('.boton_ver_menos');
+
+const IMAGENES_POR_PAGINA = 4;
+
+let paginaActual = 1;
+
+const TOTAL_PAGINAS = Math.ceil(contenedorGaleria.children.length / IMAGENES_POR_PAGINA);
+
+function mostrarPagina(pagina) {
+  const indiceInicio = (pagina - 1) * IMAGENES_POR_PAGINA;
+  const indiceFin = indiceInicio + IMAGENES_POR_PAGINA;
+  for (let i = indiceInicio; i < indiceFin && i < contenedorGaleria.children.length; i++) {
+    contenedorGaleria.children[i].classList.remove('d-none');
+  }
+}
+
+function ocultarPagina(pagina) {
+  const indiceInicio = (pagina - 1) * IMAGENES_POR_PAGINA;
+  const indiceFin = indiceInicio + IMAGENES_POR_PAGINA;
+  for (let i = indiceInicio; i < indiceFin && i < contenedorGaleria.children.length; i++) {
+    contenedorGaleria.children[i].classList.add('d-none');
+  }
+}
+
+function actualizarBotones() {
+  if (paginaActual === 1) {
+    botonVerMas.classList.remove('d-none');
+    botonVerMenos.classList.add('d-none');
+  } else if (paginaActual === TOTAL_PAGINAS) {
+    botonVerMas.classList.add('d-none');
+    botonVerMenos.classList.remove('d-none');
+  } else {
+    botonVerMas.classList.remove('d-none');
+    botonVerMenos.classList.remove('d-none');
+  }
+}
+
+mostrarPagina(paginaActual);
+actualizarBotones();
+
+botonVerMas.addEventListener('click', () => {
+  paginaActual++;
+  mostrarPagina(paginaActual);
+  actualizarBotones();
+  if (paginaActual === TOTAL_PAGINAS) {
+    botonVerMas.classList.add('d-none');
+  }
+});
+
+botonVerMenos.addEventListener('click', () => {
+  ocultarPagina(paginaActual);
+  paginaActual--;
+  mostrarPagina(paginaActual);
+  actualizarBotones();
+  if (paginaActual === 1) {
+    botonVerMenos.classList.add('d-none');
+  }
+  botonVerMas.classList.remove('d-none');
+});
