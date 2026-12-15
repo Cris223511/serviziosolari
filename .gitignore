@@ -1,6 +1,10 @@
 # enlace local con el proyecto de vercel
 .vercel
 
+# variables de entorno, nunca al repositorio
+.env
+.env.*
+
 # registros cuando algo falla
 *.log
 

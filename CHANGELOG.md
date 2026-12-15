@@ -1,8 +1,17 @@
 # Historial de cambios
 
-Este documento recoge los cambios importantes del sitio de Servizi Solari, de la versión más reciente a la más antigua. Cada versión publicada tiene además su entrada en las [releases del repositorio](https://github.com/Cris223511/serviziosolari/releases).
+Este documento recoge los cambios importantes del sitio de Solar Servizi, antes Servizi Solari, de la versión más reciente a la más antigua. Cada versión publicada tiene además su entrada en las [releases del repositorio](https://github.com/Cris223511/solarservizi/releases).
 
 El formato sigue la convención de [Keep a Changelog](https://keepachangelog.com/es/) y el versionado es [semántico](https://semver.org/lang/es/). El primer número marca los cambios mayores, el segundo las funciones nuevas y el tercero las correcciones.
+
+## 1.1.0 (2026-12-15)
+
+- **Nombre nuevo de la empresa.** Servizi Solari SRLS pasa a llamarse Solar Servizi SRLS. El cambio se aplica en las cuatro páginas, en el título de la pestaña, en el encabezado, en el aviso de cookies, en el pie de página y en el texto del enlace a Facebook.
+- **Logo de la pantalla de carga.** La imagen con el nombre se rehízo con «SOLAR» y «SERVIZI SRLS», con las mismas tipografías, colores y posición del original. Pasa de 9922 a 2000 píxeles y de 1 MB a 300 KB.
+- **Imágenes renombradas y más livianas.** El ícono de la pestaña y el logo del encabezado se llaman ahora `solar-servizi-favicon.png` y `solar-servizi-logo.png`. El ícono pasa de 4 MB a 64 KB y el logo de 658 KB a 56 KB, sin cambio visible. Se borraron las siete imágenes con el nombre anterior, incluidas cuatro que el sitio no usaba.
+- **Dirección y repositorio nuevos.** El sitio se publica en [solarservizi.vercel.app](https://solarservizi.vercel.app) y la dirección anterior redirige a la nueva. El repositorio pasa a [Cris223511/solarservizi](https://github.com/Cris223511/solarservizi), y los enlaces al nombre anterior también redirigen.
+- **Sin cambios** en la cuenta de Instagram, el correo, la PEC ni la ficha de Google Maps, que siguen con el nombre anterior porque son cuentas de la empresa.
+- **README y capturas** actualizados con el nombre nuevo.
 
 ## 1.0.3 (2026-12-15)
 

@@ -1,12 +1,12 @@
 <p align="center">
-  <img src="assets/logo/logo.png" alt="Servizi Solari logo" width="120">
+  <img src="assets/logo/logo.png" alt="Solar Servizi logo" width="120">
 </p>
 
-<h1 align="center">Servizi Solari</h1>
+<h1 align="center">Solar Servizi</h1>
 
 <p align="center">
-  <b>Informational website for Servizi Solari SRLS, an Italian solar panel installation company based in Asti.</b><br>
-  It presents the company, its services, a gallery of its work and its contact details in four languages.
+  <b>Informational website for Solar Servizi SRLS, an Italian solar panel installation company based in Asti.</b><br>
+  It presents the company, its services, a gallery of its work and its contact details in four languages. It was previously named Servizi Solari SRLS.
 </p>
 
 <p align="center">
@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Cris223511/serviziosolari/releases/latest"><img src="https://img.shields.io/github/v/release/Cris223511/serviziosolari?label=version&color=0b6fc2" alt="latest version"></a>
+  <a href="https://github.com/Cris223511/solarservizi/releases/latest"><img src="https://img.shields.io/github/v/release/Cris223511/solarservizi?label=version&color=0b6fc2" alt="latest version"></a>
   <img src="https://img.shields.io/badge/HTML-CSS-0b6fc2" alt="html and css">
   <img src="https://img.shields.io/badge/Bootstrap-5.0-0b6fc2" alt="bootstrap 5.0">
   <img src="https://img.shields.io/badge/languages-IT%20%C2%B7%20ES%20%C2%B7%20EN%20%C2%B7%20FR-0b6fc2" alt="four languages">
@@ -27,9 +27,9 @@
 
 The site is published on Vercel and opens in Italian, the company's language.
 
-**[serviziosolari.vercel.app](https://serviziosolari.vercel.app)**
+**[solarservizi.vercel.app](https://solarservizi.vercel.app)**
 
-The other versions are available in [Spanish](https://serviziosolari.vercel.app/es/index.html), [English](https://serviziosolari.vercel.app/en/index.html) and [French](https://serviziosolari.vercel.app/fr/index.html). The changes in each version are listed in the [changelog](CHANGELOG.md), written in Spanish.
+The other versions are available in [Spanish](https://solarservizi.vercel.app/es/index.html), [English](https://solarservizi.vercel.app/en/index.html) and [French](https://solarservizi.vercel.app/fr/index.html). The changes in each version are listed in the [changelog](CHANGELOG.md), written in Spanish.
 
 <p align="center">
   <img src="assets/screenshots/inicio.png" alt="home page in Italian" width="49%">
@@ -95,14 +95,14 @@ npx serve .
 
 ## Publishing changes
 
-The Vercel project is named `serviziosolari` and is connected to this repository. Every push to `main` goes to production automatically, and every branch or pull request gets a preview with its own address.
+The Vercel project is named `solarservizi` and is connected to this repository. Every push to `main` goes to production automatically, and every branch or pull request gets a preview with its own address.
 
 It can also be published by hand from the repository folder with the Vercel CLI.
 
 | Command | What it does |
 | ------- | ------------ |
 | `vercel deploy` | Publishes a preview with a temporary address. |
-| `vercel deploy --prod` | Publishes to production at serviziosolari.vercel.app. |
+| `vercel deploy --prod` | Publishes to production at solarservizi.vercel.app. The previous address, serviziosolari.vercel.app, redirects to the new one. |
 
 The `.vercelignore` file keeps this README, the changelog and the `assets` folder out of the published site, since they are only meant for the repository. `vercel.json` adds security headers and a seven day cache for the images.
 
@@ -121,4 +121,4 @@ vercel.json       site headers on Vercel
 
 ## Credits
 
-Website built by [Cris223511](https://github.com/Cris223511) for Servizi Solari SRLS. The texts, the logo and the photos belong to the company and are not released under an open license.
+Website built by [Cris223511](https://github.com/Cris223511) for Solar Servizi SRLS. The texts, the logo and the photos belong to the company and are not released under an open license.

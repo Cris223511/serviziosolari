@@ -1,12 +1,12 @@
 <p align="center">
-  <img src="assets/logo/logo.png" alt="logo de Servizi Solari" width="120">
+  <img src="assets/logo/logo.png" alt="logo de Solar Servizi" width="120">
 </p>
 
-<h1 align="center">Servizi Solari</h1>
+<h1 align="center">Solar Servizi</h1>
 
 <p align="center">
-  <b>Sitio web informativo de Servizi Solari SRLS, empresa italiana de instalación de paneles solares con sede en Asti.</b><br>
-  Presenta a la empresa, sus servicios, una galería de obras y los datos de contacto en cuatro idiomas.
+  <b>Sitio web informativo de Solar Servizi SRLS, empresa italiana de instalación de paneles solares con sede en Asti.</b><br>
+  Presenta a la empresa, sus servicios, una galería de obras y los datos de contacto en cuatro idiomas. Antes se llamaba Servizi Solari SRLS.
 </p>
 
 <p align="center">
@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Cris223511/serviziosolari/releases/latest"><img src="https://img.shields.io/github/v/release/Cris223511/serviziosolari?label=versi%C3%B3n&color=0b6fc2" alt="última versión"></a>
+  <a href="https://github.com/Cris223511/solarservizi/releases/latest"><img src="https://img.shields.io/github/v/release/Cris223511/solarservizi?label=versi%C3%B3n&color=0b6fc2" alt="última versión"></a>
   <img src="https://img.shields.io/badge/HTML-CSS-0b6fc2" alt="html y css">
   <img src="https://img.shields.io/badge/Bootstrap-5.0-0b6fc2" alt="bootstrap 5.0">
   <img src="https://img.shields.io/badge/idiomas-IT%20%C2%B7%20ES%20%C2%B7%20EN%20%C2%B7%20FR-0b6fc2" alt="cuatro idiomas">
@@ -27,9 +27,9 @@
 
 El sitio está publicado en Vercel y se abre en italiano, el idioma de la empresa.
 
-**[serviziosolari.vercel.app](https://serviziosolari.vercel.app)**
+**[solarservizi.vercel.app](https://solarservizi.vercel.app)**
 
-Las otras versiones están en [español](https://serviziosolari.vercel.app/es/index.html), [inglés](https://serviziosolari.vercel.app/en/index.html) y [francés](https://serviziosolari.vercel.app/fr/index.html). Los cambios de cada versión están en el [historial de cambios](CHANGELOG.md).
+Las otras versiones están en [español](https://solarservizi.vercel.app/es/index.html), [inglés](https://solarservizi.vercel.app/en/index.html) y [francés](https://solarservizi.vercel.app/fr/index.html). Los cambios de cada versión están en el [historial de cambios](CHANGELOG.md).
 
 <p align="center">
   <img src="assets/screenshots/inicio.png" alt="portada del sitio en italiano" width="49%">
@@ -95,14 +95,14 @@ npx serve .
 
 ## Publicar cambios
 
-El proyecto de Vercel se llama `serviziosolari` y está conectado a este repositorio. Cada *push* a `main` se publica solo en producción y cada rama o *pull request* recibe una vista previa con su propia dirección.
+El proyecto de Vercel se llama `solarservizi` y está conectado a este repositorio. Cada *push* a `main` se publica solo en producción y cada rama o *pull request* recibe una vista previa con su propia dirección.
 
 También se puede publicar a mano desde la carpeta del repositorio con la CLI de Vercel.
 
 | Comando | Qué hace |
 | ------- | -------- |
 | `vercel deploy` | Publica una vista previa con una dirección temporal. |
-| `vercel deploy --prod` | Publica en producción, en serviziosolari.vercel.app. |
+| `vercel deploy --prod` | Publica en producción, en solarservizi.vercel.app. La dirección anterior, serviziosolari.vercel.app, redirige a la nueva. |
 
 El archivo `.vercelignore` deja fuera del sitio publicado este README, el historial de cambios y la carpeta `assets`, que solo sirven para el repositorio. `vercel.json` añade cabeceras de seguridad y una caché de siete días para las imágenes.
 
@@ -121,4 +121,4 @@ vercel.json       cabeceras del sitio en Vercel
 
 ## Créditos
 
-Sitio desarrollado por [Cris223511](https://github.com/Cris223511) para Servizi Solari SRLS. Los textos, el logotipo y las fotografías pertenecen a la empresa y no se distribuyen con licencia abierta.
+Sitio desarrollado por [Cris223511](https://github.com/Cris223511) para Solar Servizi SRLS. Los textos, el logotipo y las fotografías pertenecen a la empresa y no se distribuyen con licencia abierta.
