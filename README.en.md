@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/version-1.0.2-0b6fc2" alt="version 1.0.2">
+  <a href="https://github.com/Cris223511/serviziosolari/releases/latest"><img src="https://img.shields.io/github/v/release/Cris223511/serviziosolari?label=version&color=0b6fc2" alt="latest version"></a>
   <img src="https://img.shields.io/badge/HTML-CSS-0b6fc2" alt="html and css">
   <img src="https://img.shields.io/badge/Bootstrap-5.0-0b6fc2" alt="bootstrap 5.0">
   <img src="https://img.shields.io/badge/languages-IT%20%C2%B7%20ES%20%C2%B7%20EN%20%C2%B7%20FR-0b6fc2" alt="four languages">
