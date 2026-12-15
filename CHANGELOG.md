@@ -1,8 +1,14 @@
 # Historial de cambios
 
-Este documento recoge los cambios importantes del sitio de Servizi Solari, de la versión más reciente a la más antigua. Cada versión publicada tiene además su entrada en las [releases del repositorio](https://github.com/cresolution/serviziosolari/releases).
+Este documento recoge los cambios importantes del sitio de Servizi Solari, de la versión más reciente a la más antigua. Cada versión publicada tiene además su entrada en las [releases del repositorio](https://github.com/Cris223511/serviziosolari/releases).
 
 El formato sigue la convención de [Keep a Changelog](https://keepachangelog.com/es/) y el versionado es [semántico](https://semver.org/lang/es/). El primer número marca los cambios mayores, el segundo las funciones nuevas y el tercero las correcciones.
+
+## 1.0.2 (2026-12-15)
+
+- **Íconos de vuelta.** El kit de Font Awesome que cargaba el sitio dejó de existir y respondía con un error 403, por lo que no se veían los íconos de los servicios, de la visión y la misión, del aviso de cookies ni del botón para volver arriba. Las cuatro páginas cargan ahora Font Awesome 6.7.2 desde el CDN gratuito de cdnjs, con verificación de integridad, y los diez íconos se muestran en todos los idiomas.
+- **Repositorio propio.** El proyecto pasa a [Cris223511/serviziosolari](https://github.com/Cris223511/serviziosolari), conectado a Vercel para que cada cambio en `main` se publique solo.
+- **Capturas del README** tomadas de nuevo con los íconos visibles, más una de la sección Servicios.
 
 ## 1.0.1 (2026-12-15)
 

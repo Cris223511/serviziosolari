@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/version-1.0.1-0b6fc2" alt="version 1.0.1">
+  <img src="https://img.shields.io/badge/version-1.0.2-0b6fc2" alt="version 1.0.2">
   <img src="https://img.shields.io/badge/HTML-CSS-0b6fc2" alt="html and css">
   <img src="https://img.shields.io/badge/Bootstrap-5.0-0b6fc2" alt="bootstrap 5.0">
   <img src="https://img.shields.io/badge/languages-IT%20%C2%B7%20ES%20%C2%B7%20EN%20%C2%B7%20FR-0b6fc2" alt="four languages">
@@ -36,10 +36,11 @@ The other versions are available in [Spanish](https://serviziosolari.vercel.app/
   <img src="assets/screenshots/nosotros.png" alt="About section with the vision and the mission" width="49%">
 </p>
 <p align="center">
+  <img src="assets/screenshots/servicios.png" alt="Services section" width="49%">
   <img src="assets/screenshots/galeria.png" alt="project gallery" width="49%">
-  <img src="assets/screenshots/contacto.png" alt="contact section with the Google map" width="49%">
 </p>
 <p align="center">
+  <img src="assets/screenshots/contacto.png" alt="contact section with the Google map" width="49%">
   <img src="assets/screenshots/movil-inicio.png" alt="home page on a phone" width="24%">
   <img src="assets/screenshots/movil-galeria.png" alt="gallery on a phone" width="24%">
 </p>
@@ -78,7 +79,7 @@ The testimonials section exists in the HTML but is commented out, so it is not d
 | Interaction | Dependency free JavaScript | Language selector, loading screen, side panel, cookies and gallery in `js/main.js` |
 | Photo viewer | [GLightbox](https://biati-digital.github.io/glightbox/) | Enlarging the gallery photos, bundled in `vendor/` |
 | Carousel | [Swiper 9](https://swiperjs.com/) | Ready for the testimonials section |
-| Icons | [Ionicons 5](https://ionic.io/ionicons), Bootstrap Icons and Font Awesome | Contact, social, service and menu icons |
+| Icons | [Ionicons 5](https://ionic.io/ionicons), Bootstrap Icons and [Font Awesome 6](https://fontawesome.com/) from the free CDN | Contact, social, service, cookie and menu icons |
 | Map | Google Maps (embedded) | Office location in Asti |
 | Hosting | [Vercel](https://vercel.com/) | Static site with no build step |
 
@@ -94,7 +95,9 @@ npx serve .
 
 ## Publishing changes
 
-The Vercel project is named `serviziosolari`. From the repository folder, with the Vercel CLI logged in to the right account, a new version is published like this.
+The Vercel project is named `serviziosolari` and is connected to this repository. Every push to `main` goes to production automatically, and every branch or pull request gets a preview with its own address.
+
+It can also be published by hand from the repository folder with the Vercel CLI.
 
 | Command | What it does |
 | ------- | ------------ |

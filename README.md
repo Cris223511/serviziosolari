@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/versi%C3%B3n-1.0.1-0b6fc2" alt="versión 1.0.1">
+  <img src="https://img.shields.io/badge/versi%C3%B3n-1.0.2-0b6fc2" alt="versión 1.0.2">
   <img src="https://img.shields.io/badge/HTML-CSS-0b6fc2" alt="html y css">
   <img src="https://img.shields.io/badge/Bootstrap-5.0-0b6fc2" alt="bootstrap 5.0">
   <img src="https://img.shields.io/badge/idiomas-IT%20%C2%B7%20ES%20%C2%B7%20EN%20%C2%B7%20FR-0b6fc2" alt="cuatro idiomas">
@@ -36,10 +36,11 @@ Las otras versiones están en [español](https://serviziosolari.vercel.app/es/in
   <img src="assets/screenshots/nosotros.png" alt="sección Nosotros con la visión y la misión" width="49%">
 </p>
 <p align="center">
+  <img src="assets/screenshots/servicios.png" alt="sección Servicios" width="49%">
   <img src="assets/screenshots/galeria.png" alt="galería de obras" width="49%">
-  <img src="assets/screenshots/contacto.png" alt="sección de contacto con el mapa de Google" width="49%">
 </p>
 <p align="center">
+  <img src="assets/screenshots/contacto.png" alt="sección de contacto con el mapa de Google" width="49%">
   <img src="assets/screenshots/movil-inicio.png" alt="portada en un celular" width="24%">
   <img src="assets/screenshots/movil-galeria.png" alt="galería en un celular" width="24%">
 </p>
@@ -78,7 +79,7 @@ La sección de testimonios está escrita en el HTML, pero comentada, por lo que 
 | Interacción | JavaScript sin dependencias | Selector de idioma, pantalla de carga, panel lateral, cookies y galería en `js/main.js` |
 | Visor de fotos | [GLightbox](https://biati-digital.github.io/glightbox/) | Ampliar las fotos de la galería, incluido en `vendor/` |
 | Carrusel | [Swiper 9](https://swiperjs.com/) | Preparado para la sección de testimonios |
-| Íconos | [Ionicons 5](https://ionic.io/ionicons), Bootstrap Icons y Font Awesome | Íconos de contacto, redes, servicios y menú |
+| Íconos | [Ionicons 5](https://ionic.io/ionicons), Bootstrap Icons y [Font Awesome 6](https://fontawesome.com/) desde el CDN gratuito | Íconos de contacto, redes, servicios, cookies y menú |
 | Mapa | Google Maps (insertado) | Ubicación de la oficina en Asti |
 | Despliegue | [Vercel](https://vercel.com/) | Sitio estático, sin paso de build |
 
@@ -94,7 +95,9 @@ npx serve .
 
 ## Publicar cambios
 
-El proyecto de Vercel se llama `serviziosolari`. Desde la carpeta del repositorio, con la CLI de Vercel iniciada en la cuenta correspondiente, se publica una versión nueva así.
+El proyecto de Vercel se llama `serviziosolari` y está conectado a este repositorio. Cada *push* a `main` se publica solo en producción y cada rama o *pull request* recibe una vista previa con su propia dirección.
+
+También se puede publicar a mano desde la carpeta del repositorio con la CLI de Vercel.
 
 | Comando | Qué hace |
 | ------- | -------- |
