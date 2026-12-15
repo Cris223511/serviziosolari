@@ -4,6 +4,11 @@ Este documento recoge los cambios importantes del sitio de Servizi Solari, de la
 
 El formato sigue la convención de [Keep a Changelog](https://keepachangelog.com/es/) y el versionado es [semántico](https://semver.org/lang/es/). El primer número marca los cambios mayores, el segundo las funciones nuevas y el tercero las correcciones.
 
+## 1.0.3 (2026-12-15)
+
+- **Servicios con su texto correcto.** Las descripciones de Carpintería y Mantenimiento estaban intercambiadas en los cuatro idiomas. Carpintería mostraba la limpieza e inspección de los paneles y Mantenimiento la instalación de grifería en madera, PVC y aluminio. Ahora cada tarjeta tiene su propia descripción, con las mismas palabras de antes.
+- **Captura de Servicios del README** tomada de nuevo con los textos corregidos.
+
 ## 1.0.2 (2026-12-15)
 
 - **Íconos de vuelta.** El kit de Font Awesome que cargaba el sitio dejó de existir y respondía con un error 403, por lo que no se veían los íconos de los servicios, de la visión y la misión, del aviso de cookies ni del botón para volver arriba. Las cuatro páginas cargan ahora Font Awesome 6.7.2 desde el CDN gratuito de cdnjs, con verificación de integridad, y los diez íconos se muestran en todos los idiomas.
