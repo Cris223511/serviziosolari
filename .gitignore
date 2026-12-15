@@ -1,0 +1,11 @@
+# enlace local con el proyecto de vercel
+.vercel
+
+# registros cuando algo falla
+*.log
+
+# basura que dejan el sistema y los editores
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea
